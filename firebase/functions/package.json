@@ -20,7 +20,7 @@
     "lint": "./node_modules/.bin/eslint --max-warnings=0 .",
     "serve": "firebase -P to-do-app-8h0250 emulators:start --only functions",
     "shell": "firebase -P to-do-app-8h0250 functions:shell",
-    "start": "npm run shell",
+    "start": "node init && npm run shell",
     "logs": "firebase -P to-do-app-8h0250 functions:log",
     "compile": "cp ../../tsconfig.template.json ./tsconfig-compile.json && tsc --project tsconfig-compile.json"
   },
